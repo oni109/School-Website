@@ -56,7 +56,7 @@
 
   /* ---------- helpers ---------- */
   const pageHero = (eyebrow, title, text, img, crumbs) =>
-    '<section class="page-hero" style="--img:url(\'' + attr(img || IMG('photo-1523050854058-8df90110c9f1')) + '\')"><div class="crumbs"><a href="#/">Home</a> / ' + esc(crumbs || title) + '</div><div class="eyebrow">' + esc(eyebrow) + '</div><h1>' + esc(title) + '</h1>' + (text ? '<p>' + esc(text) + '</p>' : '') + '</section>';
+    '<section class="page-hero" style="--img:url(\'' + attr(img || IMG('photo-1541339907198-e08756dedf3f')) + '\')"><div class="crumbs"><a href="#/">Home</a> / ' + esc(crumbs || title) + '</div><div class="eyebrow">' + esc(eyebrow) + '</div><h1>' + esc(title) + '</h1>' + (text ? '<p>' + esc(text) + '</p>' : '') + '</section>';
   const sectionHead = (eyebrow, title, text, center) => '<div class="section-head' + (center ? ' center' : '') + '"><div class="eyebrow">' + esc(eyebrow) + '</div><h2>' + esc(title) + '</h2>' + (text ? '<p>' + esc(text) + '</p>' : '') + '</div>';
   const newsCard = n => '<a class="card" href="#/news/' + attr(n.slug || n.id) + '"><div class="card-img" style="background-image:url(\'' + attr(n.image) + '\')"></div><div class="card-body"><small>' + esc(n.category) + ' · ' + fmtDate(n.date, 'short') + '</small><h3>' + esc(n.title) + '</h3><p>' + esc(n.summary) + '</p><span class="text-link">Read more</span></div></a>';
   const upcoming = n => S.all('events').filter(e => (e.endDate || e.date) >= EPS.today()).sort((a, b) => a.date.localeCompare(b.date)).slice(0, n || 99);
@@ -178,7 +178,7 @@
       $$('#fee-tabs .chip-btn').forEach(b => b.onclick = () => show(b.dataset.g));
       show('nursery');
     });
-    return pageHero('Admissions', 'Join the ' + st().shortName + ' family', 'Admissions are open for the ' + st().session + ' session. Here is everything you need to know.', IMG('photo-1523050854058-8df90110c9f1'), 'Admissions') +
+    return pageHero('Admissions', 'Join the ' + st().shortName + ' family', 'Admissions are open for the ' + st().session + ' session. Here is everything you need to know.', IMG('photo-1541339907198-e08756dedf3f'), 'Admissions') +
       '<section class="section">' + sectionHead('How to apply', 'Five simple steps', '', true) + '<div class="steps">' +
       [['Apply online', 'Complete the online form, or collect a form at the school office.'], ['Get a reference', 'You receive an application reference number instantly.'], ['Visit & assessment', 'Nursery: informal interaction. Primary & Secondary: entrance examination.'], ['Admission decision', 'Track your status online with your reference and phone number.'], ['Accept & resume', 'Pay acceptance and first-term fees, then collect your child\'s admission number.']].map(x => '<div class="step"><h3>' + x[0] + '</h3><p>' + x[1] + '</p></div>').join('') +
       '</div><div class="form-actions" style="justify-content:center;margin-top:28px"><a class="btn" href="#/apply">START APPLICATION</a><a class="btn ghost" href="#/track">TRACK AN APPLICATION</a></div></section>' +

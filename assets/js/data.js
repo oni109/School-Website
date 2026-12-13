@@ -330,7 +330,7 @@
       { id: 'n2', slug: 'inter-house-sports', title: 'Inter-house sports: St. Paul House takes the trophy', category: 'Sports', date: '2026-11-07', image: IMG('photo-1526232761682-d26e03ac148e'), summary: 'A day of colour, teamwork and healthy competition as our four houses competed on the school field.', body: 'Our annual inter-house sports competition was a great success. Pupils and students from St. Peter, St. Paul, St. Mary and St. Joseph houses competed in track events, relays, football and the much-loved parents\' race.\n\nCongratulations to St. Paul House, overall winners for this year, and thank you to all the parents and guardians who came to cheer.', published: true },
       { id: 'n3', slug: 'science-quiz', title: 'Students shine at diocesan science quiz', category: 'Achievement', date: '2026-10-22', image: IMG('photo-1532094349884-543bc11b234d'), summary: 'Our JSS team reached the final of the inter-school science quiz competition.', body: 'Our Junior Secondary science quiz team represented the school with distinction, reaching the final round of the inter-school science quiz.\n\nWe are proud of their preparation, teamwork and sportsmanship, and thank their teachers for the extra coaching sessions.', published: true },
       { id: 'n4', slug: 'reading-week', title: 'Reading Week: every child a reader', category: 'Academics', date: '2026-10-05', image: IMG('photo-1503676260728-1c00da094a0b'), summary: 'Storytelling, spelling bees and book swaps for nursery and primary pupils.', body: 'Reading Week brought storytelling sessions, spelling bees, a book swap and visits from guest readers.\n\nParents can support reading at home by reading together for fifteen minutes every evening.', published: true },
-      { id: 'n5', slug: 'pta-meeting', title: 'PTA general meeting — all parents invited', category: 'Community', date: '2026-11-20', image: IMG('photo-1523050854058-8df90110c9f1'), summary: 'Parents and guardians are invited to the First Term PTA general meeting.', body: 'The First Term PTA general meeting will discuss school development projects, security, and the upcoming Christmas activities. All parents and guardians are encouraged to attend.', published: true }
+      { id: 'n5', slug: 'pta-meeting', title: 'PTA general meeting — all parents invited', category: 'Community', date: '2026-11-20', image: IMG('photo-1541339907198-e08756dedf3f'), summary: 'Parents and guardians are invited to the First Term PTA general meeting.', body: 'The First Term PTA general meeting will discuss school development projects, security, and the upcoming Christmas activities. All parents and guardians are encouraged to attend.', published: true }
     ];
 
     const events = [
@@ -350,7 +350,7 @@
       ['Primary pupils at work', 'Classroom', 'photo-1509062522246-3755977927d7'],
       ['Science practical', 'Science', 'photo-1532094349884-543bc11b234d'],
       ['Secondary students', 'Classroom', 'photo-1529390079861-591de354faf5'],
-      ['Graduation day', 'Events', 'photo-1523050854058-8df90110c9f1'],
+      ['Graduation day', 'Events', 'photo-1541339907198-e08756dedf3f'],
       ['Sports day', 'Sports', 'photo-1526232761682-d26e03ac148e'],
       ['Reading together', 'Nursery', 'photo-1588072432836-e10032774350'],
       ['Library time', 'Classroom', 'photo-1497633762265-9d179a990aa6'],
